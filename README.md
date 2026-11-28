@@ -22,3 +22,7 @@ Campus Task Manager is a simple web application that helps students manage assig
 
 Malika Alya Fauziahaty
 Telkom University
+
+## Preview
+
+![Preview](screenshot.png)
