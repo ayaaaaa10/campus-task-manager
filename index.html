@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Campus Task Manager</h1>
+
+    <div class="form">
+        <input type="text" id="taskInput" placeholder="Masukkan tugas">
+
+        <select id="statusInput">
+            <option value="Belum Dikerjakan">Belum Dikerjakan</option>
+            <option value="Proses">Proses</option>
+            <option value="Selesai">Selesai</option>
+        </select>
+
+        <input type="date" id="deadlineInput">
+
+        <button onclick="addTask()">Tambah</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Tugas</th>
+                <th>Status</th>
+                <th>Deadline</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody id="taskList"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
